@@ -1,0 +1,30 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["2RR5QBDK5H.app.rork.zyoyxv9ovlx3ydgai8hvz"],
+        "components": [
+          { "/": "/invite/*" },
+          { "/": "/invite" },
+          { "/": "/join/*" }
+        ]
+      }
+    ]
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
