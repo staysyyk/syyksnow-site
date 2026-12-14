@@ -1,0 +1,24 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.rork.zyoyxv9ovlx3ydgai8hvz",
+      "sha256_cert_fingerprints": [
+        "5C:C5:DE:B2:79:8B:62:86:40:FD:99:00:DF:F9:8C:D5:DB:E5:A2:41:63:8E:6D:4C:85:54:F8:DD:42:32:2F:A6"
+      ]
+    }
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
