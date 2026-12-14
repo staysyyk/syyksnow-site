@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open SYYK SNOW</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: #0B0F14; color: #F2F7FC; font-family: -apple-system, system-ui, sans-serif; text-align: center; }
+    .c { padding: 32px; max-width: 380px; }
+    h1 { font-size: 26px; margin: 0 0 8px; }
+    p { color: #8FA3B8; }
+    .code { font: 800 32px ui-monospace, monospace; letter-spacing: 6px; color: #6FB4FF;
+      background: #151C24; border-radius: 16px; padding: 14px; margin: 18px 0; }
+    a { display: block; background: #2E7DF6; color: #fff; text-decoration: none; font-weight: 700;
+      padding: 16px; border-radius: 999px; }
+  </style>
+</head>
+<body>
+  <div class="c">
+    <h1>Open SYYK SNOW</h1>
+    <p>Open the app, or enter this code in SYYK SNOW.</p>
+    <div class="code" id="code"></div>div>
+    <a id="open" href="#">Open in SYYK SNOW</a>a>
+    <p id="soon" style="display:none">Don't have the app yet? It's coming soon.</p>
+  </div>div>
+  <script>
+    const q = new URLSearchParams(location.search);
+    const kind = (q.get("kind") || "crew").toLowerCase();
+    // A shared leaderboard link carries a case-sensitive board code, not a typed invite code.
+    const isBoard = kind === "board";
+    const isFamily = kind === "family";
+    const code = isBoard ? (q.get("code") || "") : (q.get("code") || "").toUpperCase();
+    if (isBoard) {
+      document.querySelector("h1").textContent = "Open this leaderboard";
+      document.querySelector("p").textContent = "Tap below to see the board in SYYK SNOW. Can you beat it?";
+      document.getElementById("code").style.display = "none";
+    } else {
+      document.getElementById("code").textContent = code || "—";
+    }
+    if (isFamily) {
+      document.querySelector("h1").textContent = "Join a family on SYYK SNOW";
+      document.querySelector("p").textContent = "Tap below to open SYYK SNOW and join. You can also type the code on Family and tap Accept.";
+      document.getElementById("soon").style.display = "block";
+    }
+    if (!code) {
+      document.getElementById("code").style.display = "none";
+      document.getElementById("open").style.display = "none";
+      document.querySelector("p").textContent = "This link has no code. Ask for a new invite link.";
+    }
+    document.getElementById("open").href = "syyksnow://" + encodeURIComponent(kind) + "/" + encodeURIComponent(code);
+  </script>
+</body>
+</html>html>
+</script></p></h1></body></style></title></head>
+
