@@ -20,10 +20,10 @@
   <div class="c">
     <h1>Open SYYK SNOW</h1>
     <p>Open the app, or enter this code in SYYK SNOW.</p>
-    <div class="code" id="code"></div>div>
-    <a id="open" href="#">Open in SYYK SNOW</a>a>
+    <div class="code" id="code"></div>
+    <a id="open" href="#">Open in SYYK SNOW</a>
     <p id="soon" style="display:none">Don't have the app yet? It's coming soon.</p>
-  </div>div>
+  </div>
   <script>
     const q = new URLSearchParams(location.search);
     const kind = (q.get("kind") || "crew").toLowerCase();
@@ -51,6 +51,4 @@
     document.getElementById("open").href = "syyksnow://" + encodeURIComponent(kind) + "/" + encodeURIComponent(code);
   </script>
 </body>
-</html>html>
-</script></p></h1></body></style></title></head>
-
+</html>
